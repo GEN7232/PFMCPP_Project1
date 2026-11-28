@@ -149,6 +149,7 @@ store.acceptReturn();
  Wait for my code review.
  */
 
+
 #include <iostream>
 int main()
 {
