@@ -52,85 +52,85 @@ arm.rotateCounterClockwise();           // 4) demonstrates camelCase
 
 
 //  1)
-//  Noun:
-//  action 1:
-
-//  action 2:
-
-//  action 3:
-
+//  Noun: teacher
+//  action 1: the teacher writes on a chalkboard
+teacher.writeOnChalkboard();
+//  action 2: teacher silences the classroom
+teacher.silenceClassroom();
+//  action 3: teacher rings the bell
+teacher.ringBell();
 //  2)
-//  Noun:
-//  action 1:
-
-//  action 2:
-
-//  action 3:
-
+//  Noun: park
+//  action 1: the park opens for the day
+park.open();
+//  action 2: the park closes for the day
+park.close()
+//  action 3: the park starts a fair that's being held there
+park.startFair();
 //  3)
-//  Noun:
-//  action 1:
-
-//  action 2:
-
-//  action 3:
-
+//  Noun: phone
+//  action 1: the phone rings
+phone.ring();
+//  action 2: the phone ends a call
+phone.endCall();
+//  action 3: the phone sends a text message
+phone.sendTextMessage();
 //  4)
-//  Noun:
-//  action 1:
-
-//  action 2:
-
-//  action 3:
-
-//  5)
-//  Noun:
-//  action 1:
-
-//  action 2:
-
-//  action 3:
-
+//  Noun: movie
+//  action 1: the movie starts
+movie.start();
+//  action 2: the movie ends
+movie.end();
+//  action 3: movie audio playback starts
+movie.startAudioPlayback();
+//  5) 
+//  Noun: stove
+//  action 1: stove turns on
+stove.turnOn();
+//  action 2: stove cooks food
+stove.cook();
+//  action 3: stove turns off
+stove.turnOff();
 //  6)
-//  Noun:
-//  action 1:
-
-//  action 2:
-
-//  action 3:
-
+//  Noun: temperature
+//  action 1: the temperature increases
+temperature.increase();
+//  action 2: the temperature decreases
+temperature.decrease();
+//  action 3: the temperature maintains its level
+temperature.maintain();
 //  7)
-//  Noun:
-//  action 1:
-
-//  action 2:
-
-//  action 3:
-
+//  Noun: student
+//  action 1: student wakes up
+student.wakeUp();
+//  action 2: student goes to class
+student.goToClass();
+//  action 3: student studies for class
+student.study();
 //  8)
-//  Noun:
-//  action 1:
-
-//  action 2:
-
-//  action 3:
-
+//  Noun: money
+//  action 1: money gets deposited to a bank account
+money.depositToBankAccount();
+//  action 2: money gets withdrawn from the account
+money.withdrawFromBankAccount();
+//  action 3: money is counteded
+money.count();
 //  9)
-//  Noun:
-//  action 1:
-
-//  action 2:
-
-//  action 3:
-
+//  Noun: door
+//  action 1: door opens
+door.open();
+//  action 2: door closes
+door.close();
+//  action 3: door slams
+door.slam();
 //  10)
-//  Noun:
-//  action 1:
-
-//  action 2:
-
-//  action 3:
-
+//  Noun: store
+//  action 1: store opens for the day
+store.open();
+//  action 2: store sells an item
+store.sell();
+//  action 3: store accepts a return
+store.acceptReturn();
 
 
 #endif
